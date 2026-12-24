@@ -10,11 +10,11 @@ Elegí **San José** y salí de San Pedro hacia Hacienda Espinal. Son 13,7 km po
 
 En **San José → Paseo libre** elegís desde dónde salir: San Pedro, San José centro, La Sabana, Escazú, Guachipelín, Santa Ana o Ciudad Colón. De ahí manejás por donde querás, incluida la Ruta 310 y Calle Mango.
 
-Las fachadas y los accesos son interpretaciones para el juego. El mapa acorta las distancias: la Ruta 27 y la 310 miden algo más de la mitad de lo real.
+En la 310 y en Calle Mango, los frentes de cada lado siguen lo que se veía desde la calle en 2023; los que no se pudieron ver y las filas de atrás son aproximados. En el resto del mapa, las fachadas y los accesos son interpretaciones para el juego. El mapa acorta las distancias: la Ruta 27 y la 310 miden algo más de la mitad de lo real.
 
 ## Cómo jugar
 
-Abrí el juego en Safari o Chrome con WebGL 2. No necesitás instalar nada ni crear una cuenta. La primera carga usa unos 4,7 MB en móvil y 15 MB en computadora.
+Abrí el juego en Safari o Chrome con WebGL 2. No necesitás instalar nada ni crear una cuenta. La primera carga usa unos 5 MB en móvil y 15 MB en computadora.
 
 En **Carrera**, tu puesto aparece arriba a la izquierda y cada rival cercano lleva su puesto sobre el techo. En San José también hay tránsito. Adelantar esos vehículos no cambia tu puesto.
 
