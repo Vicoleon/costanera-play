@@ -8,7 +8,18 @@ Elegí **San José** y salí de San Pedro hacia Hacienda Espinal. Son 13,7 km po
 
 ## Cómo jugar
 
-Usá una computadora con un navegador compatible con WebGL 2. La primera carga descarga unos 19 MB. No necesitás instalar nada ni crear una cuenta.
+Abrí el juego en Safari o Chrome con WebGL 2. No necesitás instalar nada ni crear una cuenta. La primera carga usa unos 4,7 MB en móvil y 15 MB en computadora.
+
+### iPad y celular
+
+1. Poné la pantalla horizontal y sostenela derecha, como un volante.
+2. En **Controles → Giroscopio**, tocá **Activar** y permití el acceso al movimiento si el navegador lo pide. También podés tocar **Giroscopio** durante la partida.
+3. Bajá el lado derecho para doblar a la derecha y el izquierdo para doblar a la izquierda. Mantené **Gas** para acelerar y usá **Freno** para detenerte o retroceder.
+4. Si el carro se desvía, poné el dispositivo en tu posición cómoda y elegí **Pausa → Controles → Centrar**.
+
+Las flechas táctiles funcionan también sin permiso de movimiento. Si un navegador integrado no abre el juego, probá el [enlace directo](https://vicoleon.github.io/costanera-play/) en Safari o Chrome.
+
+### Computadora
 
 | Acción | Teclado |
 | --- | --- |
