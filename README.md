@@ -6,6 +6,12 @@ Elegí **San José** y salí de San Pedro hacia Hacienda Espinal. Son 13,7 km po
 
 [![La Ruta 27 a la altura de la salida de Guachipelín en Costanera](ruta-27.png)](https://vicoleon.github.io/costanera-play/)
 
+## Guachipelín en paseo libre
+
+Salí de [la rotonda de Multiplaza](https://vicoleon.github.io/costanera-play/?paseo=multiplaza), pasá bajo la 27 por Calle Matapalo y seguí por Calle Mango. Vas a ver [Blue Valley School](https://vicoleon.github.io/costanera-play/?paseo=blue-valley) a tu derecha. Al llegar a [Construplaza](https://vicoleon.github.io/costanera-play/?paseo=construplaza), doblá a la derecha para subir por la 310 hasta [Mount View School](https://vicoleon.github.io/costanera-play/?paseo=mount-view).
+
+En **San José → Paseo libre** también podés elegir cualquiera de esos puntos de partida. El juego acorta el tramo industrial de Calle Mango para unir las salidas de la autopista. Las fachadas y los predios son aproximaciones artísticas.
+
 ## Cómo jugar
 
 Abrí el juego en Safari o Chrome con WebGL 2. No necesitás instalar nada ni crear una cuenta. La primera carga usa unos 4,7 MB en móvil y 15 MB en computadora.
