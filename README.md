@@ -11,10 +11,11 @@ Elegí **San José** y salí de San Pedro hacia Hacienda Espinal. Son 13,7 km po
 En **San José → Paseo libre**, elegí una salida y seguí la línea amarilla del minimapa. Podés desviarte cuando querás.
 
 - [Mount View → Multiplaza](https://vicoleon.github.io/costanera-play/?paseo=mount-view). Bajá por la 310, pasá por debajo del puente y girá a la izquierda para entrar a la 27 hacia San José. Tomá la salida de Multiplaza y seguí la rotonda hasta el bulevar.
+- [Condominio Guachipelín 3-10](https://vicoleon.github.io/costanera-play/?paseo=condominio). Empezá frente al portón abierto. Seguí la línea amarilla para dar la vuelta completa por las piscinas, las canchas y las casas. Podés acortar la vuelta por cualquiera de las tres calles transversales y volver a la 310 por la salida.
 - [Calle Mango → Blue Valley](https://vicoleon.github.io/costanera-play/?paseo=blue-valley). Doblá a la derecha en el portón. Seguí hasta las canchas o tomá el atajo a la izquierda para volver a Calle Mango. También podés [empezar en el campus](https://vicoleon.github.io/costanera-play/?paseo=campus).
 - [Multiplaza → Calle Mango](https://vicoleon.github.io/costanera-play/?paseo=multiplaza). Pasá bajo la 27 por Calle Matapalo. Si seguís de frente en el colegio, llegás a [Construplaza](https://vicoleon.github.io/costanera-play/?paseo=construplaza) y podés subir por la 310 hacia Mount View.
 
-Las fachadas y los predios son interpretaciones para el juego. El circuito interno es ficticio. En el mapa se acortan tramos entre las salidas de la autopista.
+Las fachadas, las zonas comunes y los accesos son interpretaciones para el juego. El circuito de Blue Valley es ficticio. En el mapa se acortan tramos entre las salidas de la autopista.
 
 ## Cómo jugar
 
