@@ -21,6 +21,8 @@ Las fachadas, las zonas comunes y los accesos son interpretaciones para el juego
 
 Abrí el juego en Safari o Chrome con WebGL 2. No necesitás instalar nada ni crear una cuenta. La primera carga usa unos 4,7 MB en móvil y 15 MB en computadora.
 
+En **Carrera**, tu puesto aparece arriba a la izquierda y cada rival cercano lleva su puesto sobre el techo. En San José también hay tránsito. Adelantar esos vehículos no cambia tu puesto.
+
 ### iPad y celular
 
 1. Poné la pantalla horizontal y sostenela derecha, como un volante.
