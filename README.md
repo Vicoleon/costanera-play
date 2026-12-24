@@ -18,6 +18,8 @@ Abrí el juego en Safari o Chrome con WebGL 2. No necesitás instalar nada ni cr
 4. Tocá **Listo**, elegí un mapa y empezá a jugar. Mantené **Gas** para acelerar y usá **Freno** para detenerte o retroceder.
 5. Si el carro se desvía, poné el dispositivo en tu posición cómoda y elegí **Pausa → Controles → Centrar**.
 
+Si la página quedó ampliada, juntá dos dedos en el centro de la pista o en el menú. En el editor ese gesto acerca o aleja el mapa.
+
 Las flechas táctiles funcionan también sin permiso de movimiento. Si un navegador integrado no abre el juego, probá el [enlace directo](https://vicoleon.github.io/costanera-play/) en Safari o Chrome.
 
 ### Computadora
