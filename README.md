@@ -8,9 +8,13 @@ Elegí **San José** y salí de San Pedro hacia Hacienda Espinal. Son 13,7 km po
 
 ## Guachipelín en paseo libre
 
-Salí de [la rotonda de Multiplaza](https://vicoleon.github.io/costanera-play/?paseo=multiplaza), pasá bajo la 27 por Calle Matapalo y seguí por Calle Mango. Vas a ver [Blue Valley School](https://vicoleon.github.io/costanera-play/?paseo=blue-valley) a tu derecha. Al llegar a [Construplaza](https://vicoleon.github.io/costanera-play/?paseo=construplaza), doblá a la derecha para subir por la 310 hasta [Mount View School](https://vicoleon.github.io/costanera-play/?paseo=mount-view).
+En **San José → Paseo libre**, elegí una salida y seguí la línea amarilla del minimapa. Podés desviarte cuando querás.
 
-En **San José → Paseo libre** también podés elegir cualquiera de esos puntos de partida. El juego acorta el tramo industrial de Calle Mango para unir las salidas de la autopista. Las fachadas y los predios son aproximaciones artísticas.
+- [Mount View → Multiplaza](https://vicoleon.github.io/costanera-play/?paseo=mount-view). Bajá por la 310, pasá por debajo del puente y girá a la izquierda para entrar a la 27 hacia San José. Tomá la salida de Multiplaza y seguí la rotonda hasta el bulevar.
+- [Calle Mango → Blue Valley](https://vicoleon.github.io/costanera-play/?paseo=blue-valley). Doblá a la derecha en el portón. Seguí hasta las canchas o tomá el atajo a la izquierda para volver a Calle Mango. También podés [empezar en el campus](https://vicoleon.github.io/costanera-play/?paseo=campus).
+- [Multiplaza → Calle Mango](https://vicoleon.github.io/costanera-play/?paseo=multiplaza). Pasá bajo la 27 por Calle Matapalo. Si seguís de frente en el colegio, llegás a [Construplaza](https://vicoleon.github.io/costanera-play/?paseo=construplaza) y podés subir por la 310 hacia Mount View.
+
+Las fachadas y los predios son interpretaciones para el juego. El circuito interno es ficticio. En el mapa se acortan tramos entre las salidas de la autopista.
 
 ## Cómo jugar
 
@@ -43,6 +47,6 @@ En **Controles** podés cambiar las teclas y configurar el mando. También podé
 
 ## Créditos
 
-El mapa de San José es una interpretación para el juego. Su trazado usa datos de [© colaboradores de OpenStreetMap](https://www.openstreetmap.org/copyright). Los autos adaptan «Car Concept» de Eric Chadwick, Darmstadt Graphics Group, bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Las texturas y el cielo proceden de Poly Haven y ambientCG (CC0).
+El mapa de San José es una interpretación para el juego. Su trazado usa datos de [© colaboradores de OpenStreetMap](https://www.openstreetmap.org/copyright). El relieve usa datos [SRTM de 30 m a través de Open Topo Data](https://www.opentopodata.org/datasets/srtm/). Los autos adaptan «Car Concept» de Eric Chadwick, Darmstadt Graphics Group, bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Las texturas y el cielo proceden de Poly Haven y ambientCG (CC0).
 
 [Licencias de Three.js y de la tipografía Overpass](CREDITOS.txt)
